@@ -24,7 +24,7 @@ issueがない時は書かない
 
 # ブランチ名
 1. ブランチの種類
-* master 公開中の安定版
+* main 公開中の安定版
 * dev-v1 バージョンごとのdevelop(左はバージョン1の例) 派生元:master
 * refactor 仕様に影響のないコード改善 派生元:dev(or master以外)
 * fix bugの修正 派生元:dev(or master以外)
