@@ -25,12 +25,12 @@ issueがない時は書かない
 # ブランチ名
 1. ブランチの種類
 * main 公開中の安定版
-* dev-v1 バージョンごとのdevelop(左はバージョン1の例) 派生元:master
-* refactor 仕様に影響のないコード改善 派生元:dev(or master以外)
-* fix bugの修正 派生元:dev(or master以外)
-* feature 新機能の実装 派生元:dev(or master以外)
-* try 新しい技術のお試しブランチ 派生元:dev(or master以外)
-* hotfix 公開中のバグ修正 派生元:master
+* develop 開発中のブランチ 派生元:main
+* refactor 仕様に影響のないコード改善 派生元:dev(or main以外)
+* fix bugの修正 派生元:dev(or main以外)
+* feature 新機能の実装 派生元:dev(or main以外)
+* try 新しい技術のお試しブランチ 派生元:dev(or main以外)
+* hotfix 公開中のバグ修正 派生元:main
 2. issue番号（#1）
 3. 詳しい説明（スペースは_で繋げる）
 
